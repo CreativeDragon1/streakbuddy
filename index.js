@@ -322,14 +322,14 @@ setInterval(async () => {
         console.log(json);
 
         const time = (json.total_seconds) / 60;
-
+        console.log(time)
         if (time > 30) {
             done[userId] = true;
         } else {
-            done[userId] - false;
+            done[userId] = false;
         }
     }
-}, 5 * 60 * 1000);
+}, 1000);
 
 setInterval(async () => {
     const now = new Date();
@@ -363,11 +363,13 @@ setInterval(async () => {
                 console.log("bro chacho is not good to go");
 
                 try {
+                    done[userId] = false;
                     await app.client.chat.postMessage({
                         channel: dm.channel.id,
                         text: "GO WORK ON YOUR PROJECT!"
                     });
                 } catch (error) {
+                    done[userId] = true;
                     console.error("Failed to send reminder:", error);
 
                 }
