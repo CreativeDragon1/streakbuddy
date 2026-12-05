@@ -17,16 +17,11 @@ I needed a way to see if i did my 30 min of hackatime everyday so i dont forget 
 - A SLACK BOT YOU CAN TALK TO?!
 - Opensource
 
-## Tech Stack
+## Tech Stack 
 
-- **Runtime:** Node.js
-- **Language:** JavaScript (CommonJS)
-- **Framework:** Express.js
-- **Slack Integration:** Slack Bolt for JavaScript (`@slack/bolt`)
-- **Communication:** Slack Socket Mode
-- **Environment Variables:** dotenv
-- **Cookie Management:** cookie-parser
-- **Cryptography:** Node.js `crypto` module
+**Language:** JavaScript
+
+**Framework:** Express.js
 
 ## How to set it up
 
